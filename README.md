@@ -22,7 +22,7 @@
 </h3>
 
 
-👋 Olá! Sou estudante de Ciência da Computação e Desenvolvedor Back-End em formação, com foco em Java. Estou em busca da minha primeira oportunidade de estágio, onde possa aplicar o que já construí e evoluir junto a uma equipe.
+👋 Olá! Sou estudante de Ciência da Computação e Desenvolvedor Back-End em formação, com foco em Java. 
 
 💻 Atualmente, estou aprofundando meus conhecimentos em Java, Programação Orientada a Objetos (POO), SQL e desenvolvimento de APIs, além de estudar Spring Boot e explorar o JavaFX para aplicações desktop.
 
