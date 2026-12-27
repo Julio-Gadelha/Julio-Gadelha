@@ -10,23 +10,31 @@
   <a href="https://julio-gadelha.github.io/Portifolio-JulioGabriel/"><img width="32" alt="Portfólio" title="Portfólio" src="https://cdn-icons-png.flaticon.com/512/1006/1006771.png" /></a>
 </p>
 
----
+##
 
-## <img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30" alt="" /> Sobre mim
+<h3>
+  <img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30"/>
+  sobre mim
+  <img src="https://media.giphy.com/media/12oufCB0MyZ1Go/giphy.gif" width="50"/>
+  <img align="right" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="230">
+</h3>
 
-<img align="right" width="230" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" alt="Animação de programação" />
+👋 Olá! Sou estudante de Ciência da Computação e Desenvolvedor Back-End.
 
-👋 Olá! Sou estudante de **Ciência da Computação** e **Desenvolvedor Back-End**.
+💻 Atualmente, estou aprofundando meus conhecimentos em Java, Programação Orientada a Objetos (POO), SQL e desenvolvimento de APIs, além de estudar Spring Boot e explorar o JavaFX para aplicações desktop.
 
-💻 Atualmente, estou aprofundando meus conhecimentos em **Java**, Programação Orientada a Objetos (POO), **SQL** e desenvolvimento de APIs, além de estudar **Spring Boot** e explorar o **JavaFX** para aplicações desktop.
+📁 Aqui no meu GitHub, compartilho projetos desenvolvidos durante minha jornada de aprendizado, desde exercícios práticos até aplicações mais completas, que demonstram minha evolução, dedicação e interesse pelo desenvolvimento de software.
 
-📁 Aqui no meu GitHub, compartilho projetos da minha jornada de aprendizado, de exercícios práticos a aplicações mais completas, que demonstram minha evolução, dedicação e interesse pelo desenvolvimento de software.
+##
 
-<br clear="right" />
+### 💻 IDE
 
----
+![VS Code](assets/vscode.svg)
+![IntelliJ IDEA](assets/intellij.svg)
 
-## 💻 Habilidades técnicas
+##
+
+### 🤖 Linguagens & Tecnologias
 
 ![Java](assets/java.svg)
 ![JavaScript](assets/javascript.svg)
@@ -34,17 +42,30 @@
 ![HTML5](assets/html5.svg)
 ![CSS3](assets/css3.svg)
 ![React](assets/react.svg)
-![Spring Boot](assets/springboot.svg)
-![JavaFX](assets/javafx.svg)
-![Bootstrap](assets/bootstrap.svg)
+
+##
+
+### 🗄️ Banco de dados
+
 ![MySQL](assets/mysql.svg)
 ![SQLite](assets/sqlite.svg)
+
+##
+
+### ⚙️ Frameworks
+
+![JavaFX](assets/javafx.svg)
+![Spring Boot](assets/springboot.svg)
+![Bootstrap](assets/bootstrap.svg)
+
+##
+
+### 🛠️ Ferramentas
+
 ![Git](assets/git.svg)
 ![GitHub](assets/github.svg)
-![VS Code](assets/vscode.svg)
-![IntelliJ IDEA](assets/intellij.svg)
 
----
+##
 
 <p align="center">
   <picture>
