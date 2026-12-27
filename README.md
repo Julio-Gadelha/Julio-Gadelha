@@ -22,13 +22,11 @@
 </h3>
 
 
-👋 Olá! Sou estudante de Ciência da Computação e Desenvolvedor Back-End  com foco em Java. 
+👋 Olá! Sou estudante de Ciência da Computação e Desenvolvedor Back-End. 
 
 💻 Atualmente, estou aprofundando meus conhecimentos em Java, Programação Orientada a Objetos (POO), SQL e desenvolvimento de APIs, além de estudar Spring Boot e explorar o JavaFX para aplicações desktop.
 
 📁 Aqui no meu GitHub, compartilho projetos desenvolvidos durante minha jornada de aprendizado, desde exercícios práticos até aplicações mais completas, que demonstram minha evolução, dedicação e interesse pelo desenvolvimento de software.
-
-🌱 Acredito que a evolução na programação acontece todos os dias, com aprendizado contínuo, prática e dedicação. Cada linha de código é uma oportunidade de melhorar.
 
 ##
 
